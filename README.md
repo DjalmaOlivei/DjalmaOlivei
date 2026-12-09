@@ -1,6 +1,6 @@
 # Olá, eu sou o Djalma 👋
 
-Desenvolvedor focado em **Back-end Java (Spring Boot, Microsserviços e APIs REST)**, com experiência também em **JavaScript/React**, **Docker** e estudos em **Web3/Solidity**.
+Desenvolvedor focado em **Back-end Java (Spring Boot, Microsserviços e APIs REST)**, com experiência também em **Node.js/Express.js**, **JavaScript/React**, **Docker** e estudos em **Web3/Solidity**.
 
 ---
 
@@ -8,7 +8,7 @@ Desenvolvedor focado em **Back-end Java (Spring Boot, Microsserviços e APIs RES
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,js,react,html,css,docker,kafka,mysql,mongodb,solidity,gcp,maven,git" alt="Tecnologias utilizadas" />
+    <img src="https://skillicons.dev/icons?i=java,spring,js,nodejs,express,react,html,css,docker,kafka,mysql,mongodb,solidity,gcp,maven,git&perline=8" alt="Tecnologias utilizadas" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@ Desenvolvedor focado em **Back-end Java (Spring Boot, Microsserviços e APIs RES
 
 ---
 
-## 📂 Projetos
+## 📂 Meus Projetos
 
 | Projeto | Stack | Descrição |
 | :--- | :--- | :--- |
@@ -33,6 +33,13 @@ Desenvolvedor focado em **Back-end Java (Spring Boot, Microsserviços e APIs RES
 | [**udemyjava**](https://github.com/DjalmaOlivei/udemyjava) | Java | Exercícios de Programação Orientada a Objetos em Java com projeto completo de um jogo de xadrez. |
 | [**Solidity_learning**](https://github.com/DjalmaOlivei/Solidity_learning) | Solidity, JavaScript, Truffle | Estudos introdutórios de Smart Contracts para Ethereum utilizando Truffle. |
 | [**react.docker.gcp**](https://github.com/DjalmaOlivei/react.docker.gcp) | React, JavaScript, Docker, Nginx | Aplicação front-end em React containerizada com Docker e Nginx para deploy no Google Cloud Platform. |
+
+## 🤝 Projetos em que Atuei
+
+| Projeto | Stack | Descrição |
+| :--- | :--- | :--- |
+| [**A3-SD-Usabilidade**](https://github.com/NathanVital/A3-SD-Usabilidade) | Node.js, Express.js, MongoDB, JWT, Docker | API REST para clínica médica onde atuei no CRUD de usuários, autenticação JWT e containerização com Docker. |
+| [**a3-estrutura-de-dados**](https://github.com/djalmafilho/a3-estrutura-de-dados) | Java | Projeto acadêmico em equipe implementando estruturas de dados personalizadas (listas de grupos e fila genérica) em Java. |
 
 <details>
 <summary>📌 Cards automáticos dos repositórios</summary>
@@ -55,6 +62,12 @@ Desenvolvedor focado em **Back-end Java (Spring Boot, Microsserviços e APIs RES
   </a>
   <a href="https://github.com/DjalmaOlivei/react.docker.gcp">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=DjalmaOlivei&repo=react.docker.gcp&theme=transparent&hide_border=true" alt="react.docker.gcp" />
+  </a>
+  <a href="https://github.com/NathanVital/A3-SD-Usabilidade">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=NathanVital&repo=A3-SD-Usabilidade&show_owner=true&theme=transparent&hide_border=true" alt="NathanVital/A3-SD-Usabilidade" />
+  </a>
+  <a href="https://github.com/djalmafilho/a3-estrutura-de-dados">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=djalmafilho&repo=a3-estrutura-de-dados&show_owner=true&theme=transparent&hide_border=true" alt="djalmafilho/a3-estrutura-de-dados" />
   </a>
 </p>
 </details>
